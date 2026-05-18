@@ -43,3 +43,4 @@ Helsinki · C · NASM · Python · Redes
 ---
 
 > Prácticas realizadas durante el curso universitario de Programación en Sistemas.
+# laboratios-c
